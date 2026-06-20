@@ -1,2 +1,29 @@
-vendor/
-public/storage/
+# Laravel
+/vendor/
+/public/storage/
+/storage/
+
+# Laravel environment
+/.env
+/.env.*
+
+# Composer
+/composer.lock
+/vendor/
+
+# Node / Vite
+/node_modules/
+/public/build/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Misc
+/public/uploads/
+
